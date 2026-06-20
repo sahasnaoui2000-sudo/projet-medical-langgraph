@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - USE_MCP_CLIENT=true
+      - MODEL_PROVIDER=mock  # Set to 'openai' or 'ollama' as needed
+      - MODEL_NAME=gpt-4o-mini
+      - OPENAI_API_KEY=      # Add key here or in .env
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # Allows connecting to local Ollama on host machine
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "5173:80"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    depends_on:
+      - backend

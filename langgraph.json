@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "medical_multi_agent_graph": "backend.app.graph:graph"
+  },
+  "env": ".env"
+}

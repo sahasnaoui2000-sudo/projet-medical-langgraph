@@ -1,0 +1,26 @@
+# Python
+venv/
+backend/app/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+
+# Base de données SQLite
+*.db
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# LangGraph
+.langgraph_api/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
