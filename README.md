@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🩺 Plateforme Médicale Multi-Agents IA — LangGraph & FastAPI
 
 Bienvenue sur la plateforme médicale multi-agents IA académique. Il s'agit d'un projet universitaire modélisant un système expert d'aide à l'orientation clinique, s'appuyant sur l'orchestration agentique de **LangGraph** (LangChain) et une interface utilisateur moderne de type SaaS médical sous **React Vite**.
@@ -172,3 +173,6 @@ Vous pouvez injecter un état de test comme suit :
 4. **Validation Clinique (Human-in-the-Loop) :** Vous basculez sur l'écran du Médecin. La synthèse clinique et le niveau d'urgence calculé par le MCP sont affichés à gauche. Saisissez le nom du médecin validateur à droite, indiquez le traitement préconisé et cochez la case de signature.
 5. **Rapport Final :** Le rapport médical complet s'affiche en format Markdown professionnel. Cliquez sur le bouton **Exporter PDF** pour télécharger la version imprimable officielle avec son en-tête clinique et son disclaimer légal obligatoire.
 6. **Historique :** Vos consultations précédentes restent enregistrées localement dans SQLite. Vous pouvez les charger à nouveau ou les supprimer en cliquant sur l'icône de corbeille.
+=======
+# projet-medical-langgraph
+>>>>>>> 852c991012f77af96420d972a872e645c76b6229
